@@ -580,3 +580,8 @@ Les décisions ci-dessous sont **figées**. Une PR/MR proposant l'inverse doit �
 - MCP Go SDK : https://github.com/mark3labs/mcp-go
 - BGE-M3 : https://huggingface.co/BAAI/bge-m3
 - 3GPP portal : https://portal.3gpp.org/
+
+## Comment travailler ici
+
+Une pull request va sur `develop`. `main` n'avance que par une promotion, que le
+propriétaire demande ([kodflow/post-commit](https://github.com/kodflow/post-commit/blob/main/flow/README.md)).
